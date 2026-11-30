@@ -1,0 +1,61 @@
+{
+ "version": 1,
+ "updatedAt": "2026-11-30T15:35:19Z",
+ "note": "쿠팡 파트너스 사이트에서 직접 만든 상품 링크(손으로 관리). 가격은 updatedAt 기준.",
+ "items": [
+  {
+   "id": "7425800568",
+   "name": "맛있는 일본어 상용한자 1026 본책 + 휴대용 암기장 + 음원 QR코드 + JLPT 대비 한자 문제, 맛있는북스",
+   "price": 16650,
+   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2023/06/26/18/0/44631f72-7dba-4268-9d3b-22969b24c465.jpg",
+   "url": "https://link.coupang.com/a/i6ytaEZdCK",
+   "rocket": false,
+   "topic": "한자 교재"
+  },
+  {
+   "id": "6064194694",
+   "name": "해커스 JLPT N5 (일본어능력시험) 한 권으로 합격, 해커스어학연구소",
+   "price": 24210,
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/212x212ex/image/retail-product-api/A00077021/64414065/71560221/main/9788965424369_L.jpg",
+   "url": "https://link.coupang.com/a/i6yA06dbAO",
+   "rocket": false,
+   "topic": "JLPT 문제집"
+  },
+  {
+   "id": "7099307037",
+   "name": "일본어 상용한자 무작정 따라하기, 1권, 길벗이지톡",
+   "price": 23400,
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/rs_quotation_api/1drwztki/2a6dfea455fd4095bf37a84e3137192f.jpg",
+   "url": "https://link.coupang.com/a/i6yyeQW08i",
+   "rocket": false,
+   "topic": "한자 교재"
+  },
+  {
+   "id": "8924692028",
+   "name": "JLPT 공식문제집 ver2.0, N5, 시원스쿨닷컴",
+   "price": 8820,
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/07/21/14/0/a7b33df4-eca4-4e22-909f-e37e01376a1e.png",
+   "url": "https://link.coupang.com/a/i6yBQbRclw",
+   "rocket": false,
+   "topic": "JLPT 문제집"
+  },
+  {
+   "id": "2352949677",
+   "name": "New 일본어 상용한자 2136 한권으로 끝내기, 다락원",
+   "price": 22050,
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/3823229895802142-1130bcfa-831b-4388-9f20-60e45afa2d5a.jpg",
+   "url": "https://link.coupang.com/a/i6ywfL0k68",
+   "rocket": false,
+   "topic": "한자 교재"
+  },
+  {
+   "id": "8805243754",
+   "name": "JLPT 공식문제집 N3 ver 2.0, 시원스쿨닷컴",
+   "price": 8820,
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/05/30/17/1/fec9617c-4cd5-4076-95c2-8c8991fefd72.png",
+   "url": "https://link.coupang.com/a/i6yCMfPuM0",
+   "rocket": false,
+   "topic": "JLPT 문제집"
+  }
+ ]
+}
