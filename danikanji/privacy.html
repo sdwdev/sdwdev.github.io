@@ -60,12 +60,12 @@
 <section id="ko">
 <h1>개인정보처리방침</h1>
 <p class="meta">다니 한자노트 (DANI KANJI NOTE) · Android 앱 · <code>com.sdw.danikanji</code><br>
-시행일: 2026년 11월 26일 (최초 게시)</p>
+시행일: 2026년 12월 1일 (최초 게시 2026년 11월 26일)</p>
 
 <div class="lead">
 <p><strong>이 앱은 개발자에게 어떤 정보도 보내지 않습니다.</strong></p>
 <p>학습 기록과 필기 내용은 전부 사용자의 기기 안에만 저장되며, 개발자가 운영하는 서버는 없습니다. 개발자는 사용자의 학습 기록을 열람할 수 없습니다.</p>
-<p>다만 손글씨 인식에 <strong>Google ML Kit</strong>을, 무료 제공을 위해 <strong>Google AdMob 광고</strong>를 사용하며, 이 과정에서 Google이 일부 정보를 수집합니다. 아래 3항과 5항에 자세히 적었습니다.</p>
+<p>다만 손글씨 인식에 <strong>Google ML Kit</strong>을, 무료 제공을 위해 <strong>Google AdMob 광고</strong>를 사용하며, 이 과정에서 Google이 일부 정보를 수집합니다. 아래 3항과 5항에 자세히 적었습니다. 홈 화면의 추천 학습서(쿠팡 파트너스)는 5-2항에 적었습니다.</p>
 </div>
 
 <h2>1. 앱이 직접 수집하는 개인정보</h2>
@@ -95,14 +95,14 @@
 <p>사용자에게 허용을 묻는 권한은 <strong>없습니다.</strong> 앱에 선언된 권한은 다음과 같습니다.</p>
 <table>
   <tr><th>권한</th><th>용도</th></tr>
-  <tr><td><code>INTERNET</code><br><code>ACCESS_NETWORK_STATE</code></td><td>인식 모델 내려받기, 광고 표시 (모델을 받은 뒤에는 오프라인에서도 학습할 수 있습니다)</td></tr>
+  <tr><td><code>INTERNET</code><br><code>ACCESS_NETWORK_STATE</code></td><td>인식 모델 내려받기, 광고 표시, 추천 학습서 목록·사진 불러오기 (모델을 받은 뒤에는 오프라인에서도 학습할 수 있습니다)</td></tr>
   <tr><td><code>com.google.android.gms.permission.AD_ID</code><br><code>ACCESS_ADSERVICES_AD_ID</code><br><code>ACCESS_ADSERVICES_ATTRIBUTION</code><br><code>ACCESS_ADSERVICES_TOPICS</code></td><td>Google AdMob 광고 SDK가 자동으로 추가하는 광고 식별자 관련 권한</td></tr>
   <tr><td><code>WAKE_LOCK</code><br><code>FOREGROUND_SERVICE</code></td><td>Google 라이브러리(모델 내려받기·광고)가 내부적으로 사용하는 권한</td></tr>
 </table>
 <p>위치, 연락처, 저장소, 카메라, 마이크, 전화, 알림 등 민감한 권한은 사용하지 않습니다.</p>
 
 <h2>5. 광고 (Google AdMob)</h2>
-<p>이 앱은 홈·학습·달력·통계 화면 맨 위에 Google AdMob 배너 광고를 표시합니다. 필기·채점·시험 화면에는 광고를 넣지 않습니다. 광고 게재 과정에서 Google 및 그 파트너가 다음과 같은 정보를 수집·이용할 수 있습니다.</p>
+<p>이 앱은 홈·학습·통계 화면 맨 위에 Google AdMob 배너 광고를 표시합니다. 필기·채점·시험·이야기 화면에는 광고를 넣지 않습니다. 광고 게재 과정에서 Google 및 그 파트너가 다음과 같은 정보를 수집·이용할 수 있습니다.</p>
 <ul>
   <li>광고 ID(Advertising ID) 등 광고 식별자</li>
   <li>IP 주소, 대략적인 위치(국가·지역 수준)</li>
@@ -113,6 +113,14 @@
 <ul>
   <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a></li>
   <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob이 수집하는 데이터 안내</a></li>
+</ul>
+
+<h2>5-2. 다니의 추천 학습서 (쿠팡 파트너스)</h2>
+<p>홈 화면 아래쪽 '다니의 추천 학습서'는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> 추천 상품을 통해 구매가 이루어지면 개발자가 쿠팡으로부터 수수료를 받습니다(상품 가격은 같습니다).</p>
+<ul>
+  <li>앱은 추천 상품 목록(상품명·가격·사진 주소·링크)을 이 웹사이트(sdwdev.github.io)에서 하루 한두 번 내려받습니다. 이때 사용자 정보는 보내지 않습니다. 웹사이트를 호스팅하는 GitHub가 일반적인 접속 기록(IP 주소 등)을 남길 수 있습니다.</li>
+  <li>상품 사진은 쿠팡 서버에서 바로 불러옵니다.</li>
+  <li>상품을 누르면 기기의 웹 브라우저(또는 쿠팡 앱)에서 쿠팡 페이지가 열리며, 그 뒤의 정보 처리에는 쿠팡의 개인정보처리방침이 적용됩니다. 쿠팡은 파트너스 링크를 통한 방문·구매를 집계하고, 개발자는 개별 사용자를 알 수 없는 클릭·구매 합계만 확인합니다.</li>
 </ul>
 
 <h2>6. 유럽(EEA)·영국 사용자의 동의</h2>
@@ -128,11 +136,12 @@
 </ul>
 
 <h2>9. 제3자 제공</h2>
-<p>개발자는 사용자의 정보를 판매하거나 제3자에게 제공하지 않습니다. 3항(ML Kit)과 5항(AdMob)에 적은 Google의 처리 외에 다른 외부 전송은 없습니다.</p>
+<p>개발자는 사용자의 정보를 판매하거나 제3자에게 제공하지 않습니다. 3항(ML Kit)과 5항(AdMob)에 적은 Google의 처리, 5-2항의 추천 목록 내려받기와 쿠팡 페이지 이동 외에 다른 외부 전송은 없습니다.</p>
 
 <h2>10. 방침의 변경</h2>
 <p>이 방침이 바뀌면 이 페이지에 수정 내용과 시행일을 게시합니다.</p>
 <ul>
+  <li>2026년 12월 1일 — 홈 화면 '다니의 추천 학습서'(쿠팡 파트너스) 안내 추가, 광고가 표시되는 화면 정정(달력은 통계에 통합).</li>
   <li>2026년 11월 26일 — 최초 게시.</li>
 </ul>
 
@@ -146,12 +155,12 @@
 <section id="en">
 <h1>Privacy Policy</h1>
 <p class="meta">DANI KANJI NOTE · Android app · <code>com.sdw.danikanji</code><br>
-Effective date: November 26, 2026 (first published)</p>
+Effective date: December 1, 2026 (first published November 26, 2026)</p>
 
 <div class="lead">
 <p><strong>This app sends nothing to the developer.</strong></p>
 <p>Your study records and handwriting stay on your device. The developer runs no server and cannot view your study records.</p>
-<p>The app uses <strong>Google ML Kit</strong> for handwriting recognition and shows <strong>Google AdMob ads</strong> to stay free. Google collects some information in the process, as described in sections 3 and 5.</p>
+<p>The app uses <strong>Google ML Kit</strong> for handwriting recognition and shows <strong>Google AdMob ads</strong> to stay free. Google collects some information in the process, as described in sections 3 and 5. The recommended books on the Home screen (Coupang Partners) are described in section 5-2.</p>
 </div>
 
 <h2>1. Personal information the app collects</h2>
@@ -181,14 +190,14 @@ Effective date: November 26, 2026 (first published)</p>
 <p>The app asks you for <strong>no</strong> runtime permissions. It declares the following:</p>
 <table>
   <tr><th>Permission</th><th>Purpose</th></tr>
-  <tr><td><code>INTERNET</code><br><code>ACCESS_NETWORK_STATE</code></td><td>Downloading the recognition model and showing ads (after the model is downloaded you can study offline)</td></tr>
+  <tr><td><code>INTERNET</code><br><code>ACCESS_NETWORK_STATE</code></td><td>Downloading the recognition model, showing ads, and loading the recommended-books list and images (after the model is downloaded you can study offline)</td></tr>
   <tr><td><code>com.google.android.gms.permission.AD_ID</code><br><code>ACCESS_ADSERVICES_AD_ID</code><br><code>ACCESS_ADSERVICES_ATTRIBUTION</code><br><code>ACCESS_ADSERVICES_TOPICS</code></td><td>Advertising-identifier permissions added automatically by the Google AdMob SDK</td></tr>
   <tr><td><code>WAKE_LOCK</code><br><code>FOREGROUND_SERVICE</code></td><td>Used internally by Google libraries (model download, ads)</td></tr>
 </table>
 <p>The app does not use location, contacts, storage, camera, microphone, phone, or notification permissions.</p>
 
 <h2>5. Advertising (Google AdMob)</h2>
-<p>The app shows a Google AdMob banner at the top of the Home, Lessons, Calendar and Statistics screens. Writing, grading and test screens never show ads. To serve ads, Google and its partners may collect and use:</p>
+<p>The app shows a Google AdMob banner at the top of the Home, Lessons and Statistics screens. Writing, grading, test and story screens never show ads. To serve ads, Google and its partners may collect and use:</p>
 <ul>
   <li>Advertising identifiers such as the Advertising ID</li>
   <li>IP address and approximate location (country/region level)</li>
@@ -199,6 +208,14 @@ Effective date: November 26, 2026 (first published)</p>
 <ul>
   <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
   <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">How AdMob collects data</a></li>
+</ul>
+
+<h2>5-2. Dani's recommended books (Coupang Partners)</h2>
+<p>The "Dani's recommended books" card at the bottom of the Home screen is part of the Coupang Partners program, and <strong>the developer receives a commission</strong> from Coupang when a purchase is made through it (the price you pay is the same).</p>
+<ul>
+  <li>The app downloads the recommendation list (product name, price, image address and link) from this website (sdwdev.github.io) once or twice a day. No user information is sent. GitHub, which hosts the website, may keep ordinary access logs such as IP addresses.</li>
+  <li>Product images are loaded directly from Coupang's servers.</li>
+  <li>Tapping a product opens the Coupang page in your browser (or the Coupang app); Coupang's privacy policy applies from then on. Coupang counts visits and purchases made through Partners links, and the developer only sees aggregate clicks and purchases that do not identify individual users.</li>
 </ul>
 
 <h2>6. Consent for EEA and UK users</h2>
@@ -214,11 +231,12 @@ Effective date: November 26, 2026 (first published)</p>
 </ul>
 
 <h2>9. Sharing with third parties</h2>
-<p>The developer does not sell or share your information. Apart from Google's processing described in sections 3 (ML Kit) and 5 (AdMob), nothing is transmitted.</p>
+<p>The developer does not sell or share your information. Apart from Google's processing described in sections 3 (ML Kit) and 5 (AdMob), and downloading the recommendation list and opening Coupang pages described in section 5-2, nothing is transmitted.</p>
 
 <h2>10. Changes</h2>
 <p>If this policy changes, the updated text and effective date will be posted on this page.</p>
 <ul>
+  <li>December 1, 2026 — added Dani's recommended books (Coupang Partners); corrected the list of screens that show ads (Calendar merged into Statistics).</li>
   <li>November 26, 2026 — first published.</li>
 </ul>
 
