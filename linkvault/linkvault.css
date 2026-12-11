@@ -1,0 +1,30 @@
+/* 링크 보관함 — 앱의 연보라 배경·남색 강조와 채널 배지 색을 따른다. 공통 레이아웃은 assets/app.css. */
+
+body.linkvault {
+  --bg: #f8f6fc;
+  --surface: #ffffff;
+  --ink: #1d1f2a;
+  --muted: #5d6070;
+  --line: #e3e2ee;
+  --accent: #4a5c8c;
+  --accent-strong: #3b4b76;
+  --accent-soft: #dde3fb;
+  --shadow: 0 1px 2px rgba(30, 35, 60, .06), 0 18px 40px -18px rgba(30, 35, 60, .28);
+  --tint-1: #fde4ec; --tint-ink-1: #c2185b;
+  --tint-2: #e6e6ea; --tint-ink-2: #26272d;
+  --tint-3: #e1eefb; --tint-ink-3: #1565c0;
+  --tint-4: #dde3fb; --tint-ink-4: #4a5c8c;
+  --frame: #26283a;
+  --closing-bg: #4a5c8c;
+  --closing-ink: #ffffff;
+  --closing-muted: rgba(255, 255, 255, .82);
+}
+
+.linkvault .status.is-live { background: var(--accent-soft); color: var(--accent); }
+
+/* 첫 화면 채널 배지 */
+.badge { position: absolute; z-index: 2; padding: 10px 16px; border-radius: 14px; color: #fff; font-size: 15px; font-weight: 800; white-space: nowrap; box-shadow: 0 10px 24px -12px rgba(30, 35, 60, .45); animation: float 6s ease-in-out infinite; }
+.badge small { display: block; font-size: 12px; font-weight: 600; opacity: .85; }
+.badge.ig { left: -4%; top: 10%; background: #e1306c; }
+.badge.th { right: -4%; top: 40%; background: #26272d; animation-delay: -2s; }
+.badge.x { left: 0; bottom: 14%; background: #1565c0; animation-delay: -4s; }

@@ -1,0 +1,30 @@
+/* 모먼티 — 앱의 연분홍 배경·베리색 강조를 따른다. 공통 레이아웃은 assets/app.css. */
+
+body.momenti {
+  --bg: #fff6f9;
+  --surface: #ffffff;
+  --ink: #2f2530;
+  --muted: #6c6170;
+  --line: #f0e2ea;
+  --accent: #a6416a;
+  --accent-strong: #8e3559;
+  --accent-soft: #f8e3ec;
+  --shadow: 0 1px 2px rgba(80, 40, 60, .06), 0 18px 40px -18px rgba(80, 40, 60, .28);
+  --tint-1: #f8e3ec; --tint-ink-1: #a6416a;
+  --tint-2: #ece6f6; --tint-ink-2: #6a5a9c;
+  --tint-3: #fff0dc; --tint-ink-3: #9a5a1f;
+  --tint-4: #e6f2ee; --tint-ink-4: #2f7a62;
+  --frame: #2f2530;
+  --closing-bg: #a6416a;
+  --closing-ink: #ffffff;
+  --closing-muted: rgba(255, 255, 255, .82);
+}
+
+.momenti .status.is-live { background: var(--accent-soft); color: var(--accent); }
+
+/* 첫 화면 O·X 카드 */
+.momenti .chip { background: var(--surface); border: 1px solid var(--line); }
+.chip span { display: block; margin-top: 2px; color: var(--muted); font-size: 12px; }
+.chip.c1 { left: -4%; top: 8%; }
+.chip.c2 { right: -4%; top: 40%; animation-delay: -2s; }
+.chip.c3 { left: 0; bottom: 12%; animation-delay: -4s; }

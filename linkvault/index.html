@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>링크 보관함 — 인스타·스레드·X 링크 저장·정리 앱</title>
+<meta name="description" content="인스타그램·스레드·X에서 공유한 링크를 폴더로 나눠 기기 안에 보관하는 Android 앱. 잊고 있던 링크는 ‘다시 보기’로 꺼내 봅니다. 회원가입 없음.">
+<link rel="canonical" href="https://sdwdev.github.io/linkvault/">
+<meta name="theme-color" content="#f8f6fc">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="링크 보관함">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="링크 보관함 — 저장만 해 두고 잊은 링크, 한곳에서 정리">
+<meta property="og:description" content="인스타그램·스레드·X 링크를 폴더로 정리하고 ‘다시 보기’로 꺼내 보는 링크 정리 앱">
+<meta property="og:url" content="https://sdwdev.github.io/linkvault/">
+<meta property="og:image" content="https://sdwdev.github.io/linkvault/img/screens/01-home.webp">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/apps/linkvault.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apps/linkvault.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/app.css">
+<link rel="stylesheet" href="linkvault.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "링크 보관함",
+  "alternateName": "LinkVault",
+  "operatingSystem": "Android",
+  "applicationCategory": "ProductivityApplication",
+  "description": "인스타그램·스레드·X 링크를 폴더로 나눠 기기 안에 보관하는 링크 정리 앱",
+  "url": "https://sdwdev.github.io/linkvault/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.gameitstudio.dwbookmarkapp",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "author": { "@type": "Organization", "name": "GameIt Studio", "url": "https://sdwdev.github.io/" }
+}
+</script>
+<meta name="google-adsense-account" content="ca-pub-4364320147278105">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4364320147278105" crossorigin="anonymous"></script>
+</head>
+<body class="app-page linkvault">
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="링크 보관함 소개 처음으로">
+      <img src="../assets/apps/linkvault.png" alt="" width="30" height="30">링크 보관함
+    </a>
+    <nav class="nav" aria-label="링크 보관함 메뉴">
+      <a class="nav-opt" href="#features">기능</a>
+      <a class="nav-opt" href="#screens">화면</a>
+      <a class="nav-opt" href="#privacy">개인정보</a>
+      <a class="nav-faq" href="#faq">자주 묻는 질문</a>
+      <a class="nav-home" href="../" title="GameIt Studio 홈">GameIt Studio</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== hero ===== -->
+  <section class="app-hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">링크 저장·정리 · LinkVault</span>
+        <h1>저장만 해 두고<br>잊은 링크,<br>한곳에서 정리</h1>
+        <p class="lead">인스타그램·스레드·X에서 공유한 링크를 폴더로 나눠 기기 안에 보관하고, 누르면 해당 앱으로 바로 열어 주는 링크 정리 앱입니다.</p>
+        <span class="status is-live">Google Play 출시 · 무료</span>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.gameitstudio.dwbookmarkapp&amp;referrer=utm_source%3Dsite%26utm_medium%3Dapp_page" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
+            Google Play에서 받기
+          </a>
+          <a class="btn btn-ghost" href="#features">기능 살펴보기</a>
+        </div>
+        <p class="note">회원가입 없음 · 저장한 링크는 기기 안에만</p>
+      </div>
+
+      <div class="hero-art">
+        <div class="blob" aria-hidden="true"></div>
+        <div class="phone">
+          <img src="img/screens/01-home.webp" width="720" height="1600"
+               alt="인스타그램 7개, 스레드 3개, X 2개 링크와 잊고 있던 링크 12개 다시 보기 카드가 있는 링크 보관함 목록 화면">
+        </div>
+        <p class="badge ig" aria-hidden="true"><small>인스타그램</small>게시물 · 릴스</p>
+        <p class="badge th" aria-hidden="true"><small>스레드</small>게시물</p>
+        <p class="badge x" aria-hidden="true"><small>X</small>게시물 · 프로필</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== features ===== -->
+  <section class="section" id="features" style="padding-top:32px">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow">주요 기능</span>
+        <h2 class="h2">공유 한 번으로 저장,<br>폴더로 정리</h2>
+      </div>
+
+      <div class="spot reveal">
+        <div class="spot-text">
+          <span class="spot-num">1</span>
+          <h3>공유 한 번으로 저장,<br>알아서 구분</h3>
+          <p>게시물에서 공유 → ‘링크 보관함에 저장’을 고르면 끝. 주소만 보고 인스타그램·스레드·X와 게시물·릴스·프로필을 구분해 색 배지로 보여 줘요.</p>
+          <ul class="checks">
+            <li>복사한 링크는 앱을 열면 알려 줌</li>
+            <li>게시물 첫 이미지 미리보기(설정에서 끌 수 있음)</li>
+            <li>같은 게시물을 두 번 저장하면 알려 줌</li>
+          </ul>
+        </div>
+        <div class="spot-art t4">
+          <div class="phone"><img src="img/screens/04-add.webp" width="720" height="1600" loading="lazy" alt="링크 주소와 제목, 메모, 폴더를 입력하는 링크 추가 화면"></div>
+        </div>
+      </div>
+
+      <div class="spot flip reveal">
+        <div class="spot-text">
+          <span class="spot-num">2</span>
+          <h3>폴더와 즐겨찾기,<br>검색까지</h3>
+          <p>레시피, 여행, 운동처럼 폴더를 만들어 담고, 자주 보는 링크는 즐겨찾기로. 제목·메모·작성자로 검색할 수 있어요.</p>
+          <ul class="checks">
+            <li>색으로 구분되는 폴더, 미분류 모아 보기</li>
+            <li>폴더 하나나 전체를 .txt 파일로 공유</li>
+          </ul>
+        </div>
+        <div class="spot-art t1">
+          <div class="phone"><img src="img/screens/03-folders.webp" width="720" height="1600" loading="lazy" alt="레시피 3개, 여행 4개, 운동 2개 폴더와 미분류 3개가 있는 폴더 화면"></div>
+        </div>
+      </div>
+
+      <div class="spot reveal">
+        <div class="spot-text">
+          <span class="spot-num">3</span>
+          <h3>잊고 있던 링크를<br>‘다시 보기’로</h3>
+          <p>일주일 넘게 열어 보지 않은 링크를 카드로 한 장씩 넘겨 봐요. 바로 열거나 즐겨찾기·폴더 이동·삭제로 정리할 수 있어요.</p>
+          <ul class="checks">
+            <li>저장한 지 얼마나 됐는지, 열어 봤는지 표시</li>
+            <li>열기를 누르면 인스타그램·스레드·X 앱으로 바로</li>
+          </ul>
+        </div>
+        <div class="spot-art t3">
+          <div class="phone"><img src="img/screens/02-review.webp" width="720" height="1600" loading="lazy" alt="7개월 전 저장, 아직 한 번도 안 열어 본 링크 카드를 보여 주는 다시 보기 화면"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== more ===== -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow">그리고</span>
+        <h2 class="h2">작지만 꼼꼼하게</h2>
+      </div>
+      <ul class="minis">
+        <li class="reveal">
+          <span class="ico t4" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg></span>
+          <h3>비밀번호 잠금</h3>
+          <p>비밀번호와 지문 등 생체 인증으로 잠가요. 잠금 중에는 최근 앱 화면에서도 목록이 보이지 않아요.</p>
+        </li>
+        <li class="reveal">
+          <span class="ico t2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg></span>
+          <h3>백업과 복원</h3>
+          <p>휴대폰을 바꿀 때 파일로 내보내고 새 폰에서 가져오면 링크와 폴더가 그대로 옮겨져요.</p>
+        </li>
+        <li class="reveal">
+          <span class="ico t1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span>
+          <h3>텍스트 파일로 공유</h3>
+          <p>모든 링크나 폴더 하나를 .txt 파일로 만들어 카카오톡·메일로 보낼 수 있어요.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== screens ===== -->
+  <section class="section" id="screens" style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow">앱 화면</span>
+        <h2 class="h2">링크 보관함을 미리 둘러보세요</h2>
+        <p>예시 링크로 찍은 실제 앱 화면입니다.</p>
+      </div>
+    </div>
+    <div class="gallery-wrap">
+      <ul class="gallery" tabindex="0" aria-label="앱 화면 모음, 옆으로 넘겨 보세요">
+        <li><figure><img src="img/screens/01-home.webp" width="720" height="1600" loading="lazy" alt="링크 목록 화면"><figcaption><strong>링크 목록</strong>채널별 개수와 색 배지</figcaption></figure></li>
+        <li><figure><img src="img/screens/02-review.webp" width="720" height="1600" loading="lazy" alt="다시 보기 화면"><figcaption><strong>다시 보기</strong>잊은 링크를 한 장씩</figcaption></figure></li>
+        <li><figure><img src="img/screens/03-folders.webp" width="720" height="1600" loading="lazy" alt="폴더 화면"><figcaption><strong>폴더</strong>주제별로 나눠 담기</figcaption></figure></li>
+        <li><figure><img src="img/screens/04-add.webp" width="720" height="1600" loading="lazy" alt="링크 추가 화면"><figcaption><strong>링크 추가</strong>제목·메모·폴더 지정</figcaption></figure></li>
+      </ul>
+    </div>
+    <p class="gallery-hint">옆으로 넘겨 더 보기 →</p>
+  </section>
+
+  <!-- ===== privacy ===== -->
+  <section class="section" id="privacy">
+    <div class="wrap">
+      <div class="trust reveal">
+        <div class="section-head" style="margin-bottom:0">
+          <span class="eyebrow">개인정보</span>
+          <h2 class="h2">내 링크는<br>내 기기에만</h2>
+          <p>회원가입이 없고, 저장한 링크는 개발자 서버로 보내지 않습니다.</p>
+        </div>
+        <ul class="trust-grid">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 6h4"/><rect x="9" y="11" width="6" height="5" rx="1"/><path d="M10.5 11V9.5a1.5 1.5 0 0 1 3 0V11"/></svg>
+            <h3>기기 안에만 저장</h3>
+            <p>링크·폴더·메모는 기기 내부에만 있어요.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.8-4 4-6 8-6s7.2 2 8 6"/><path d="m17 3 4 4M21 3l-4 4"/></svg>
+            <h3>회원가입 없음</h3>
+            <p>계정을 만들지 않고 바로 써요.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 3 8.3 7 10 4-1.7 7-5.6 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            <h3>잠금으로 가리기</h3>
+            <p>비밀번호·생체 인증 잠금과 최근 앱 화면 가리기.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 16 0 8 8 0 0 0-16 0"/><path d="m9 9 6 6M15 9l-6 6"/></svg>
+            <h3>독립 앱</h3>
+            <p>Instagram, Threads, X와 제휴하거나 후원받지 않은 앱이에요.</p>
+          </li>
+        </ul>
+        <div class="notice">
+          <h3>알아 두세요</h3>
+          <ul>
+            <li>링크 미리보기를 켜 두면 게시물의 첫 이미지를 가져오기 위해 해당 주소에 접속해요. 설정에서 끌 수 있어요.</li>
+            <li>앱을 지우면 저장한 링크도 함께 지워져요. 휴대폰을 바꾸기 전에는 파일로 내보내 두세요.</li>
+            <li>무료로 제공하기 위해 광고를 표시하며, 이 과정에서 Google이 광고 식별자 등을 처리해요.</li>
+          </ul>
+          <p style="margin-top:16px"><a href="privacy.html">개인정보처리방침 전문 보기 →</a> · <a href="terms.html">서비스 약관</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" id="faq" style="padding-top:24px">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="h2">자주 묻는 질문</h2>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>인스타그램 ‘저장됨’과 무엇이 다른가요?</summary>
+          <p>인스타그램·스레드·X의 저장 기능은 각 앱 안에 따로 쌓입니다. 링크 보관함은 세 곳의 링크를 한 앱에서 주제별 폴더로 모으고, 오래 안 본 링크를 ‘다시 보기’로 꺼내 줍니다.</p>
+        </details>
+        <details>
+          <summary>원래 이름이 ‘줍줍’이던 앱인가요?</summary>
+          <p>네. 2026년 10월에 ‘링크 보관함(LinkVault)’으로 이름을 바꿨습니다. 저장한 링크는 그대로 이어집니다.</p>
+        </details>
+        <details>
+          <summary>휴대폰을 바꾸면 링크를 옮길 수 있나요?</summary>
+          <p>설정의 ‘파일로 내보내기’로 저장한 뒤 새 휴대폰에서 ‘파일에서 가져오기’를 하면 링크와 폴더가 그대로 옮겨집니다. 이미 있는 링크는 건너뜁니다.</p>
+        </details>
+        <details>
+          <summary>무료인가요?</summary>
+          <p>무료로 받을 수 있고, 광고가 표시됩니다.</p>
+        </details>
+      </div>
+      <p class="ladder-note reveal" style="margin-top:24px;text-align:center"><a href="https://gamedw.tistory.com/entry/인스타-저장-게시물-정리-방법-스레드·X-링크까지-폴더로" rel="noopener">블로그: 인스타 저장 게시물 정리 방법 →</a></p>
+    </div>
+  </section>
+
+  <!-- ===== closing ===== -->
+  <section class="section" style="padding-top:24px">
+    <div class="wrap">
+      <div class="closing has-icon reveal">
+        <h2 class="h2">저장한 링크,<br>이제 다시 꺼내 보세요</h2>
+        <p>공유 한 번이면 저장되고, 폴더로 정리됩니다.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.gameitstudio.dwbookmarkapp&amp;referrer=utm_source%3Dsite%26utm_medium%3Dapp_page" rel="noopener">Google Play에서 받기</a>
+          <a class="btn btn-ghost" href="mailto:sdwdev89@gmail.com?subject=%EB%A7%81%ED%81%AC%20%EB%B3%B4%EA%B4%80%ED%95%A8%20%EB%AC%B8%EC%9D%98">문의하기</a>
+        </div>
+        <img class="buddy-icon" src="../assets/apps/linkvault.png" alt="" width="180" height="180">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="../"><span class="brand-mark" aria-hidden="true">G</span>GameIt Studio</a>
+        <p>링크 보관함은 1인 개발 스튜디오 GameIt Studio가 만들고 운영합니다.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h2>링크 보관함</h2>
+          <ul>
+            <li><a href="https://play.google.com/store/apps/details?id=com.gameitstudio.dwbookmarkapp&amp;referrer=utm_source%3Dsite%26utm_medium%3Dapp_page" rel="noopener">Google Play</a></li>
+            <li><a href="#faq">자주 묻는 질문</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="terms.html">서비스 약관</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>연락처</h2>
+          <ul>
+            <li><a href="mailto:sdwdev89@gmail.com">sdwdev89@gmail.com</a></li>
+            <li><a href="https://github.com/sdwdev" rel="noopener">GitHub</a></li>
+            <li><a href="https://gamedw.tistory.com/category/IT%EC%A0%95%EB%B3%B4" rel="noopener">블로그</a></li>
+            <li><a href="../">GameIt Studio 홈</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 GameIt Studio. Instagram, Threads, X는 각 소유자의 상표입니다. Google Play는 Google LLC의 상표입니다.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window) || !items.length) return;
+    document.documentElement.classList.add('js');
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>
