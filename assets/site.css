@@ -377,5 +377,6 @@ a.app-tile:hover { border-color: var(--accent); box-shadow: var(--shadow); trans
 .app-card:hover .big-icon { transform: translateY(-6px); }
 .v-momenti { background: linear-gradient(150deg, #f6e3ec, #e6dcf3); }
 .v-linkvault { background: linear-gradient(150deg, #fde3ec, #f9eef3); }
+.v-danikanji { background: linear-gradient(150deg, #e9f3ef, #ddd6e6); }
 .app-card { scroll-margin-top: 90px; }
 @media (max-width: 560px) { .app-visual .big-icon { width: 104px; height: 104px; margin-top: 56px; } }
